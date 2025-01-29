@@ -25,7 +25,7 @@ function testCode() {
                 : console.log(`%c TEST FAILED for ${displayInput}\n\tExpected ${displayExpected} as result but got ${displayResult} instead`,`color: ${failColor}; font-size: ${fontSize};`)
             console.log('')
         } catch(err) {
-            if(err.message.includes(input)){
+            if(err.message.includes(test.input)){
                 console.log(`%c TEST FAILED for ${displayInput} - Expected ${displayExpected} as result but got an error instead\n\t${err.message}`,`color: ${failColor}; font-size: ${fontSize};`)
                 console.log('')
             }
